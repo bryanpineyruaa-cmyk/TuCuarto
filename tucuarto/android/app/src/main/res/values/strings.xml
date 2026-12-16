@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TuCuarto</string>
+    <string name="title_activity_main">TuCuarto</string>
+    <string name="package_name">com.tucuarto.app</string>
+    <string name="custom_url_scheme">com.tucuarto.app</string>
+</resources>
